@@ -1,5 +1,5 @@
 
-package com.demo;
+package com.demo.dayy2;
 
 public class Book {
 
@@ -31,4 +31,3 @@ public class Book {
         return price;
     }
 }
-

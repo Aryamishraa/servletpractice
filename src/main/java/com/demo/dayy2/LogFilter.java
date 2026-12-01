@@ -1,4 +1,4 @@
-package com.demo;
+package com.demo.dayy2;
 
 import java.io.IOException;
 
