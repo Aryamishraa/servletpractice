@@ -1,0 +1,4 @@
+<context-param>
+    <param-name>appName</param-name>
+    <param-value>Library Portal</param-value>
+</context-param>
